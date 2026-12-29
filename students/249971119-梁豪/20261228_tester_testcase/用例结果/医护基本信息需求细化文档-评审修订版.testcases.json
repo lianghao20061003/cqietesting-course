@@ -34,10 +34,10 @@
       "actual": "",
       "executor": "梁豪",
       "studentId": "249971119",
-      "executedAt": "2026-12-28 11:08:54",
+      "executedAt": "2026-12-29 09:21:29",
       "deviceId": "A00C-DB25-27B7-359F",
-      "signature": "450a826f32257baf30bdf88a9ddfa064",
-      "bugId": ""
+      "signature": "2cd2448b0527b7327c6254e38779a39c",
+      "bugId": "16"
     },
     {
       "id": "TC-RV-002",

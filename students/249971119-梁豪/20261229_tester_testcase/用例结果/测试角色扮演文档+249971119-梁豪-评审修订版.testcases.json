@@ -30,10 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:00",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "60407fe7d96849d57ae0cecf42107dcb",
       "bugId": ""
     },
     {
@@ -57,10 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:03",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "7dd5d4b511f35244735a6765d299ee1d",
       "bugId": ""
     },
     {
@@ -84,10 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:05",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "8cd8c5e245036110b7a4a3077dfe55dd",
       "bugId": ""
     },
     {
@@ -112,10 +121,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:07",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "0ac2119bd07bb34002586af60d5a5e7d",
       "bugId": ""
     },
     {
@@ -139,10 +151,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:10",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "36a27dd2400da8f6d5546733c411c084",
       "bugId": ""
     },
     {
@@ -166,10 +181,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:12",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "bb5a20ff1e0a293c43242f3828496127",
       "bugId": ""
     },
     {
@@ -193,10 +211,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:15",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "ee97907e79074debdd11f8a3422302f3",
       "bugId": ""
     },
     {
@@ -221,10 +242,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:17",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "ed37dc1782e428d6ccfc1c68ebc0194c",
       "bugId": ""
     },
     {
@@ -248,10 +272,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:20",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "4bbf71816445c6784208a277776fea94",
       "bugId": ""
     },
     {
@@ -275,10 +302,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:22",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "eac63af62d11293c2e74a2c2c5052596",
       "bugId": ""
     },
     {
@@ -302,10 +332,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:25",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "ca5f765c271050b679e41274a5aaf4be",
       "bugId": ""
     },
     {
@@ -330,10 +363,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:42",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "6510bf367abeafeb840cff6bf3a825fd",
       "bugId": ""
     },
     {
@@ -357,10 +393,13 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:44",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "6b73b77b317476d2cfe3bc083295c8d7",
       "bugId": ""
     },
     {
@@ -384,10 +423,13 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:47",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "c852038027b33a6610d18fbe43208f25",
       "bugId": ""
     },
     {
@@ -410,10 +452,13 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:49",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "f7b0015056625e65c42a4fdb159743e1",
       "bugId": ""
     },
     {
@@ -438,10 +483,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:52",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "cfdc9a7e528840e294048b6246540746",
       "bugId": ""
     },
     {
@@ -465,10 +513,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:54",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "b7d1711a70e5c3bc937f383036fd7e8d",
       "bugId": ""
     },
     {
@@ -492,10 +543,13 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:57",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "dcb9acb40bbacb8899b3e0115e525fb8",
       "bugId": ""
     },
     {
@@ -520,10 +574,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-DEV-23-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:32:59",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "025c4ccb3c068523bd17ca24dd66f345",
       "bugId": ""
     },
     {
@@ -547,10 +604,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-DEV-23-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:02",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "4ebdd7cb6548c3608598d9e9075006b5",
       "bugId": ""
     },
     {
@@ -574,10 +634,13 @@
         "列表条数不变"
       ],
       "trace": "F-DEV-23-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:04",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "1512b8914fde572b4821d9ead6f69bf0",
       "bugId": ""
     },
     {
@@ -601,10 +664,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-DEV-23-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:07",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "1e1a10250554bc1e3e4775f10deab64f",
       "bugId": ""
     },
     {
@@ -629,10 +695,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-DEV-23-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:09",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "f6436b888afa1f6ef7593e5348fe65bb",
       "bugId": ""
     },
     {
@@ -656,10 +725,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-DEV-23-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:12",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "cf0d7aeccb7f5a90902cd5ab2975d822",
       "bugId": ""
     },
     {
@@ -683,10 +755,13 @@
         "列表条数不变"
       ],
       "trace": "F-DEV-23-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:14",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "d33041dc2e988e9a4b93f7758f2e6861",
       "bugId": ""
     },
     {
@@ -710,10 +785,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-DEV-23-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:17",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "3ed823ac818cced1b8c552f6b7738e94",
       "bugId": ""
     },
     {
@@ -738,10 +816,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-DEV-23-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:19",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "a29f6fb57b1b96803c8ee9e7d281d279",
       "bugId": ""
     },
     {
@@ -765,10 +846,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-DEV-23-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:22",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "474d4db7246971e1714feba3d21e839d",
       "bugId": ""
     },
     {
@@ -792,10 +876,13 @@
         "列表条数不变"
       ],
       "trace": "F-DEV-23-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:24",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "ff64e711952098c4e14eeffe3b9ee5d7",
       "bugId": ""
     },
     {
@@ -819,10 +906,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-DEV-23-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:32",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "809bb84553d63ea1ea8c6211761099a8",
       "bugId": ""
     },
     {
@@ -846,10 +936,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-DEV-23-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:35",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "ed0ada9042b7fd4128c9d987c6d1db30",
       "bugId": ""
     },
     {
@@ -873,10 +966,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-DEV-23-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:37",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "05ebda925ec322d18630edf7d78d9b1e",
       "bugId": ""
     },
     {
@@ -900,10 +996,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-DEV-23-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:40",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "b7577c064904d5df8c16d991c49a18f2",
       "bugId": ""
     },
     {
@@ -927,10 +1026,13 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-DEV-23-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:42",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "0985ecc31f5a56c49c7ad7b485d0ca08",
       "bugId": ""
     },
     {
@@ -955,10 +1057,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-DEV-23-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:45",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "259ce8ace52f804d0fe0017687f7336b",
       "bugId": ""
     },
     {
@@ -982,10 +1087,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-DEV-23-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:47",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "7a34f233548d00f70ddc85b964727fe0",
       "bugId": ""
     },
     {
@@ -1009,10 +1117,13 @@
         "列表条数不变"
       ],
       "trace": "F-DEV-23-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:50",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "31da0f369aba4e99923e13ecb8653c9d",
       "bugId": ""
     },
     {
@@ -1036,10 +1147,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-DEV-23-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:52",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "27ae6f8ec3cc9cbc7d8ff8a4d765afaf",
       "bugId": ""
     },
     {
@@ -1064,10 +1178,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-DEV-23-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:55",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "eba66aa66130de3ed356b21837c652ef",
       "bugId": ""
     },
     {
@@ -1092,10 +1209,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-DEV-23-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:33:58",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "58cfd79df52e9f1cafe765f758ac574d",
       "bugId": ""
     },
     {
@@ -1119,10 +1239,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-DEV-23-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:00",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "43442118b9c5cf4f9d3aafac484a599d",
       "bugId": ""
     },
     {
@@ -1146,10 +1269,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-DEV-23-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:03",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "fe3a2502eb981d6108f9a120e10134d5",
       "bugId": ""
     },
     {
@@ -1173,10 +1299,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-DEV-23-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:05",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "25a8b2b725e56cf4c4828ca015fd683e",
       "bugId": ""
     },
     {
@@ -1200,10 +1329,13 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-DEV-23-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:08",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "ddb6ce5b0640d6c44f19bdf23c023c5a",
       "bugId": ""
     },
     {
@@ -1228,10 +1360,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-DEV-23-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:10",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "ef3c8fbb8c99c1d8f9bb10cf57d97155",
       "bugId": ""
     },
     {
@@ -1255,10 +1390,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-DEV-23-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:13",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "d39760a24400db025f01de1ccbe1fd8b",
       "bugId": ""
     },
     {
@@ -1282,10 +1420,13 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-DEV-23-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:15",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "793265b1fecc7fc5c5ffa42f9ea2e886",
       "bugId": ""
     },
     {
@@ -1310,10 +1451,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-DEV-23-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:24",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "ca8787cb750fd0e38cefa6626390eef8",
       "bugId": ""
     },
     {
@@ -1337,10 +1481,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-DEV-23-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:26",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "032a39f2103b4b408a2fcbfbb36b2813",
       "bugId": ""
     },
     {
@@ -1364,10 +1511,13 @@
         "列表条数不变"
       ],
       "trace": "F-DEV-23-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:29",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "7e814adeb7a972343043baa26879aa10",
       "bugId": ""
     },
     {
@@ -1391,10 +1541,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-DEV-23-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:31",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "176a421005f34cd3301eb4840aebe47d",
       "bugId": ""
     },
     {
@@ -1418,10 +1571,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-DEV-23-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:34",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "4fc15e4a6d24c658cd0edbef92b83753",
       "bugId": ""
     },
     {
@@ -1445,10 +1601,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-DEV-23-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:36",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "3ac3b82ad87b9877c230a3bc6d55c8da",
       "bugId": ""
     },
     {
@@ -1472,10 +1631,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-DEV-23-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:39",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "bc747bdb91678455f88abe4eb854a40c",
       "bugId": ""
     },
     {
@@ -1499,10 +1661,13 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-DEV-23-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:41",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "98fde56a42a39911e8cf131642113280",
       "bugId": ""
     },
     {
@@ -1527,10 +1692,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-DEV-23-09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:44",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "93669879e856a3158de96e3768edcbfb",
       "bugId": ""
     },
     {
@@ -1554,10 +1722,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-DEV-23-09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:46",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "9a295c494375daee47c547d076e97952",
       "bugId": ""
     },
     {
@@ -1581,10 +1752,13 @@
         "列表条数不变"
       ],
       "trace": "F-DEV-23-09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:49",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "76bbfd27c82a46fd42c553d187bb67b8",
       "bugId": ""
     },
     {
@@ -1608,10 +1782,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-DEV-23-09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:51",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "03a1d098d204931497fd01c086ea0a89",
       "bugId": ""
     },
     {
@@ -1636,10 +1813,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-DEV-23-10",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:54",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "fc598b918ad1842d1b9b932bb20171bc",
       "bugId": ""
     },
     {
@@ -1663,10 +1843,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:56",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "3b11100904ebf7773ee12ad934b8f52d",
       "bugId": ""
     },
     {
@@ -1690,10 +1873,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:34:59",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "5822a47a24dd3b06291e3a6687b0a829",
       "bugId": ""
     },
     {
@@ -1717,10 +1903,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:01",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "4d750d4c85a990eadfd3a5144ab0c1a8",
       "bugId": ""
     },
     {
@@ -1744,10 +1933,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:04",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "522f7299e9619d2db85b2296bb1ada3f",
       "bugId": ""
     },
     {
@@ -1771,10 +1963,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:06",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "53b9a178aef90206f0841038042a2ac9",
       "bugId": ""
     },
     {
@@ -1798,10 +1993,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:14",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "5dedee3ad6c7a6d9c4fb7029e8a095e3",
       "bugId": ""
     },
     {
@@ -1825,10 +2023,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:17",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "b5df80e4b5893f1bf006cd464b1d1b58",
       "bugId": ""
     },
     {
@@ -1852,10 +2053,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:19",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "3c3d23b264713baa1dcd8feb88f326f6",
       "bugId": ""
     },
     {
@@ -1878,10 +2082,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:22",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "d620f9e85e51002add44fe831187bea6",
       "bugId": ""
     },
     {
@@ -1904,10 +2111,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:24",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "609c8af6141bf73c94ce6e5d963345df",
       "bugId": ""
     },
     {
@@ -1929,10 +2139,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:27",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "794b2029d8a6a879a4b6a4b19b062b8c",
       "bugId": ""
     },
     {
@@ -1954,10 +2167,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:29",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "5c188a50d85959331290db8b0c823409",
       "bugId": ""
     },
     {
@@ -1979,10 +2195,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:32",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "fa448ae8518f86762baffc9efc823318",
       "bugId": ""
     },
     {
@@ -2004,10 +2223,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:34",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "772aac50270759ff1a142e8629a1552d",
       "bugId": ""
     },
     {
@@ -2028,10 +2250,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:37",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "cd4c9d51c3a2b6bee9101532264aadb5",
       "bugId": ""
     },
     {
@@ -2052,10 +2277,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:40",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "9e1b1c4e2d4b7c431f1b9588197bfcca",
       "bugId": ""
     },
     {
@@ -2076,10 +2304,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:42",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "7fe9daf1781ffe0e3134955e36eac16a",
       "bugId": ""
     },
     {
@@ -2100,10 +2331,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:45",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "84bfeb008ede5f882cf8b9cc25a4510a",
       "bugId": ""
     },
     {
@@ -2124,10 +2358,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:47",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "27a27e338f2a1285dd651f7731a68a94",
       "bugId": ""
     },
     {
@@ -2148,10 +2385,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEV-23-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:50",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "616b7e6754289e48b62860cf7e9736c7",
       "bugId": ""
     },
     {
@@ -2172,10 +2412,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEV-23-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:52",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "1cf24f83148d10d2c5bf09a5f593b2df",
       "bugId": ""
     },
     {
@@ -2196,10 +2439,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEV-23-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:55",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "5a5f74840aee73f9ea2f23c400841791",
       "bugId": ""
     },
     {
@@ -2220,10 +2466,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEV-23-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:35:57",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "0e0e6e2269cd46fcc2c7544641657224",
       "bugId": ""
     },
     {
@@ -2244,10 +2493,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEV-23-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:06",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "a83bfddbc4567c6a225af582111ba8dc",
       "bugId": ""
     },
     {
@@ -2268,10 +2520,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEV-23-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:09",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "f8bba6f1db9f74653753143ecf95a1c0",
       "bugId": ""
     },
     {
@@ -2292,10 +2547,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEV-23-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:11",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "ddb0e31d06fa33e061cdc5bf3e230d46",
       "bugId": ""
     },
     {
@@ -2316,10 +2574,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEV-23-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:14",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "960e73e0b00b6f6ab225580e2d91a843",
       "bugId": ""
     },
     {
@@ -2340,10 +2601,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEV-23-09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:16",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "1188bf745326cfb86a4bc10d69ce0a6d",
       "bugId": ""
     },
     {
@@ -2364,10 +2628,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEV-23-10",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:19",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "9e45995e9e8ca21f184a126d7bba9186",
       "bugId": ""
     },
     {
@@ -2389,10 +2656,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:21",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "94692abcf9529b73ed45ca65493830ff",
       "bugId": ""
     },
     {
@@ -2414,10 +2684,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:24",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "83bb76e1b9813436f4a844257e81f18c",
       "bugId": ""
     },
     {
@@ -2439,10 +2712,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:26",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "b7607a1628c74850e5b5eed916b190b8",
       "bugId": ""
     },
     {
@@ -2464,10 +2740,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:29",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "e7ea636fffe3b11001226ba066600f44",
       "bugId": ""
     },
     {
@@ -2489,10 +2768,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:31",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "0b5d355a40644e5de7ad9b2654183eea",
       "bugId": ""
     },
     {
@@ -2514,10 +2796,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-DEV-23-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:34",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "fd3fae4b249d6fb5aa0eb0f152a8e0e0",
       "bugId": ""
     },
     {
@@ -2539,10 +2824,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-DEV-23-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:36",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "400e3dad569350ad4d4bed333dd6eeb8",
       "bugId": ""
     },
     {
@@ -2564,10 +2852,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-DEV-23-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:39",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "63c615f575e991f0a9dd0b775cbbc762",
       "bugId": ""
     },
     {
@@ -2589,10 +2880,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-DEV-23-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:41",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "75b5428907608024a559d22a7ec214c7",
       "bugId": ""
     },
     {
@@ -2614,10 +2908,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-DEV-23-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:44",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "24b86eb51c10575e6ad3baf98ef526e5",
       "bugId": ""
     },
     {
@@ -2639,10 +2936,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-DEV-23-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:46",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "1d6a9a9f62e3d297ab0cb7668d3c4691",
       "bugId": ""
     },
     {
@@ -2664,10 +2964,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-DEV-23-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:49",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "70f2f173b1ab5f92551bc23d1fd22ef6",
       "bugId": ""
     },
     {
@@ -2689,10 +2992,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-DEV-23-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:36:57",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "5c9730dfc7ab58cbd1210a9f4f244643",
       "bugId": ""
     },
     {
@@ -2714,10 +3020,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-DEV-23-09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:37:00",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "04cbfb5d2d64195bc3c17d58389828c5",
       "bugId": ""
     },
     {
@@ -2739,10 +3048,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-DEV-23-10",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:37:02",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "b1980946aebd81a3dd56201cdfb55905",
       "bugId": ""
     },
     {
@@ -2764,10 +3076,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-DEV-23-11",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:37:05",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "63ac05af1d2426f2f042445d75c3b246",
       "bugId": ""
     },
     {
@@ -2789,10 +3104,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-DEV-23-12",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:37:07",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "98f788bef7c9b72c291f7888e283270e",
       "bugId": ""
     },
     {
@@ -2814,10 +3132,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-DEV-23-13",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:37:10",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "e6e208382e798f22f8541a662c0cea74",
       "bugId": ""
     },
     {
@@ -2839,10 +3160,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-DEV-23-14",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：测试角色扮演文档为角色演练口径，模块名非系统实际菜单，无对应页面与数据口径，本轮不纳入功能执行。",
+      "executor": "梁豪",
+      "studentId": "249971119",
+      "executedAt": "2026-12-29 12:37:12",
+      "deviceId": "A00C-DB25-27B7-359F",
+      "signature": "8d5586c4d13972b1015854d1fbe99df4",
       "bugId": ""
     }
   ],
